@@ -1,0 +1,16 @@
+{
+  "mtp_device_name": "Kindle Scribe",
+  "mtp_notebooks_path": "Internal Storage/.notebooks",
+  "local_source_path": "X:\\Obsidian\\kindlesync\\source",
+  "work_path": "X:\\Obsidian\\kindlesync\\work",
+  "obsidian_notes_path": "X:\\Obsidian\\JA\\Kindle\\notes",
+  "obsidian_images_path": "X:\\Obsidian\\JA\\Kindle\\images",
+  "sqlite_db_path": "X:\\Obsidian\\kindlesync\\db\\kindle_sync.db",
+  "calibre_convert": "C:\\Program Files\\Calibre2\\ebook-convert.exe",
+  "tesseract_cmd": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+  "tesseract_lang": "por+eng",
+  "ocr_dpi": 150,
+  "ocr_width": 1560,
+  "inkscape_cmd": "C:\\Program Files\\Inkscape\\bin\\inkscape.exe",
+  "imagemagick_cmd": "magick"
+}

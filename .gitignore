@@ -1,0 +1,22 @@
+# Copied notebooks from device
+source/
+
+# Temporary conversion files
+work/
+
+# SQLite database
+db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Spike / debug scripts output
+spike_*.py
+
+# Claude Code internal directory
+.claude/
+
+# Scratch files
+test.txt
